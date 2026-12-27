@@ -187,16 +187,7 @@
 
 
 
-<br>
-
-
-
-<div align="center">
-
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Jeyfferson&theme=dracula" alt="GitHub Streak" />
-
-</div>
-
+[![GitHubCard](https://githubcard.com/Jeyfferson.svg)](https://githubcard.com/Jeyfferson/card?utm_source=github&utm_medium=readme)
 
 
 ---
