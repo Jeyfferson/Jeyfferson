@@ -153,6 +153,7 @@
 <br/>
 <br/>
 
+
 ### 📊 Estatísticas
 
 
@@ -180,7 +181,7 @@
 ---
 
 
-
+<!--
 ## 📊 Estatísticas do GitHub
 
 
@@ -199,4 +200,4 @@
   <sub>Desenvolvido com 💙 por Jeyfferson da Silva</sub>
 
 </div>
-
+-->
